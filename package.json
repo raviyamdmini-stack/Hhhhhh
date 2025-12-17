@@ -1,0 +1,15 @@
+{
+  "name": "klw-ranking",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+"baileys": "npm:@fuxxy-star/baileys@latest",
+    "express": "^4.19.2",
+    "moment-timezone": "^0.5.45",
+    "pino": "^8.21.0"
+  }
+}
